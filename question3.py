@@ -1,17 +1,11 @@
+def merge(dict1, dict2):
+    merged_dict = {**dict1, **dict2}
+    return merged_dict
 
-dictionary = {
-    'cherry': 'red',
-    'apple': 'green',
-    'banana': 'yellow',
-    'date': 'brown'
-}
+# Define two dictionaries
+dict1 = {'a': 10, 'b': 20}
+dict2 = {'b': 30, 'c': 40}
 
-
-sorted_by_keys = dict(sorted(dictionary.items()))
-
-
-sorted_by_values = dict(sorted(dictionary.items(), key=lambda item: item[1]))
-
-print("Original Dictionary:", dictionary)
-print("Sorted by Keys:", sorted_by_keys)
-print("Sorted by Values:", sorted_by_values)
+# Call the merge() function and print the merged dictionary
+result = merge(dict1, dict2)
+print("Merged Dictionary:", result)
